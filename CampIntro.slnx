@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CampIntroConsole/CampIntroConsole.csproj" />
+  <Project Path="DeğerlerVeReferansTipleri/DeğerlerVeReferansTipleri.csproj" />
+  <Project Path="Donguler/Donguler.csproj" />
+  <Project Path="Matematik/Matematik.csproj" />
+  <Project Path="Metotlar/Metotlar.csproj" />
+</Solution>

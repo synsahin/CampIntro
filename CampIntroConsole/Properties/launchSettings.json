@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CampIntroConsole": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

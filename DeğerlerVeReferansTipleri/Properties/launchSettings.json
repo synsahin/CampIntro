@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "DeğerlerVeReferansTipleri": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

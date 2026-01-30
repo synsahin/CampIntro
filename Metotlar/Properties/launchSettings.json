@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Metotlar": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

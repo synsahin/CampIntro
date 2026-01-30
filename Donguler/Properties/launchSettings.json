@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Donguler": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
