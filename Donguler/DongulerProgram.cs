@@ -1,6 +1,6 @@
 ﻿namespace Donguler
 {
-    internal class Program
+    internal class DongulerProgram
     {
         static void Main(string[] args)
         {

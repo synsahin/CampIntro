@@ -1,7 +1,11 @@
 <Solution>
+  <Project Path="../CampIntroOld/ClassIntro/ClassIntro.csproj" />
   <Project Path="CampIntroConsole/CampIntroConsole.csproj" />
   <Project Path="DeğerlerVeReferansTipleri/DeğerlerVeReferansTipleri.csproj" />
   <Project Path="Donguler/Donguler.csproj" />
+  <Project Path="GenericsIntro/GenericsIntro.csproj" Id="90b11bc9-17a7-42c5-b243-37e2ac772d75" />
+  <Project Path="Koleksiyonlar/Koleksiyonlar.csproj" Id="354e4099-ea1b-4c96-8189-d561e25f3b7b" />
   <Project Path="Matematik/Matematik.csproj" />
   <Project Path="Metotlar/Metotlar.csproj" />
+  <Project Path="OOP1/OOP1.csproj" Id="3e0209c9-9397-4173-95cd-e8f451627a0d" />
 </Solution>

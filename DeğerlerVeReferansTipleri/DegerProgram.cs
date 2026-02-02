@@ -5,7 +5,7 @@
         static void Main(string[] args)
         {
 
-            /* int sayi1 = 10;      ifadesinde sonucu 20 verecektir because kod yukarıdan        
+            /* int sayi1 = 10;      ifadesinde sonucu 20 verecektir çünkü kod yukarıdan        
              int sayi2 = 20;        aşağı okunur ve sayı1 e sayı2 nin değeri atandığında    
              sayi1 = sayi2;              sayı1in artık sayı2 ile bir işi kalmaz sayı2 nin
              sayi2 = 65;                  atama işlemi gerçekleştirilirkenki değeri alır ve 

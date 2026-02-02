@@ -41,8 +41,7 @@ namespace Metotlar
             sepetManager.Ekle2("Armut", "yeşil armut", 12, 10);
             sepetManager.Ekle2("elma", "yeşil elma", 12, 9);
             sepetManager.Ekle2("karpuz", "db karpuzu", 12, 8);
-            //bir class içersindeki verileri korumak ve
-            //bu verilere kontrollü şekilde erişmek demektir.
+           
 
 
         }

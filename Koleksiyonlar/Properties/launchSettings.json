@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Koleksiyonlar": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

@@ -11,7 +11,8 @@ namespace Metotlar
             Console.WriteLine("Tebrikler, Sepete Eklendi :" + urun.Adi);
         }
 
-        public void Ekle2(string urunAdi, string aciklama, double fiyat, int stokAdedi)
+        public void Ekle2(string urunAdi, string aciklama, double fiyat, int stokAdedi) //Encapsulation: bir class içersindeki verileri korumak ve
+                                                                                        //bu verilere kontrollü şekilde erişmek demektir."public, private"
         {
             Console.WriteLine("Tebriks sepete eklendi" + urunAdi);
         }

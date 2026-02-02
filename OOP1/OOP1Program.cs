@@ -1,0 +1,33 @@
+﻿namespace OOP1
+{
+    class OOP1Program
+    {
+        static void Main(string[] args)
+        {
+            Product product1 = new Product
+            { 
+            Id = 1,
+            CategoryId = 2,
+            ProductName = "Masa",
+            UnitInStock = 3,
+             };
+
+            Product product2 = new Product
+            {
+                Id = 2,
+                CategoryId = 5,
+                UnitInStock = 5,
+                ProductName = "Kalem",
+                UnitPrice = 35
+            };
+
+            ProductManager productManager = new ProductManager();
+            productManager.Add(product1);
+            Console.WriteLine(product1.ProductName);
+
+            productManager.Topla(3, 6);
+
+            
+        }
+    }
+}

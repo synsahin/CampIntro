@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "GenericsIntro": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
