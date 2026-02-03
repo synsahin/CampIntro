@@ -8,4 +8,6 @@
   <Project Path="Matematik/Matematik.csproj" />
   <Project Path="Metotlar/Metotlar.csproj" />
   <Project Path="OOP1/OOP1.csproj" Id="3e0209c9-9397-4173-95cd-e8f451627a0d" />
+  <Project Path="OOP2/OOP2.csproj" Id="f340115e-34b9-45c9-8312-9ea753a183b1" />
+  <Project Path="OOP3/OOP3.csproj" Id="2aed33b8-f0c9-4de2-a467-2c81389b8552" />
 </Solution>
